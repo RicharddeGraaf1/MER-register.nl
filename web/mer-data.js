@@ -8,6 +8,184 @@ export const PROVINCIES = ['Groningen','Fryslân','Drenthe','Overijssel','Flevol
 
 export const trajecten = [
  {
+  "id": "evolution-terminals-b-v-te-vlissingen",
+  "titel": "Evolution Terminals B.V. (te Vlissingen)",
+  "bevoegdGezag": "Provincie Zeeland, Provincie Zeeland",
+  "initiatiefnemer": "Evolution Terminals BV",
+  "instrument": "overig",
+  "provincie": "Zeeland",
+  "coord": [
+   51.478,
+   3.815
+  ],
+  "events": [
+   {
+    "datum": "2024-01-10",
+    "type": "mer-beoordeling",
+    "blad": "Provinciaal blad",
+    "link": "https://zoek.officielebekendmakingen.nl/prb-2024-362.html"
+   },
+   {
+    "datum": "2024-02-21",
+    "type": "mer-beoordeling",
+    "blad": "Provinciaal blad",
+    "link": "https://zoek.officielebekendmakingen.nl/prb-2024-2213.html"
+   },
+   {
+    "datum": "2026-04-30",
+    "type": "terinzage MER",
+    "blad": "Provinciaal blad",
+    "link": "https://zoek.officielebekendmakingen.nl/prb-2026-7303.html"
+   },
+   {
+    "datum": "2026-09-16",
+    "type": "mer-beoordeling",
+    "blad": "Provinciaal blad",
+    "link": "https://zoek.officielebekendmakingen.nl/prb-2026-15772.html"
+   }
+  ],
+  "documenten": [
+   {
+    "soort": "MER-bijlage",
+    "titel": "MER-bijlage — 013465-3802-bijlagenoverzicht-20231201-v10",
+    "link": "https://pas.commissiemer.nl/files/nl/3802/013465-3802-bijlagenoverzicht-20231201-v10.pdf"
+   },
+   {
+    "soort": "MER-bijlage",
+    "titel": "MER-bijlage — 013454-3802-013-mra-etbv-bijl-7-onderzoek-steigers",
+    "link": "https://pas.commissiemer.nl/files/nl/3802/013454-3802-013-mra-etbv-bijl-7-onderzoek-steigers.pdf"
+   }
+  ],
+  "onderliggendeRegelingen": [],
+  "bevoegdGezagUniform": "Provincie Zeeland",
+  "bronhouderCode": "pv29"
+ },
+ {
+  "id": "ontwikkeling-flevokust-lelystad",
+  "titel": "Ontwikkeling Flevokust Lelystad",
+  "bevoegdGezag": "Provincie Flevoland",
+  "initiatiefnemer": "Provincie Flevoland",
+  "instrument": "overig",
+  "provincie": "Flevoland",
+  "coord": [
+   52.5502,
+   5.5146
+  ],
+  "events": [
+   {
+    "datum": "2014-02-12",
+    "type": "voornemen/NRD",
+    "blad": "Staatscourant",
+    "link": "https://zoek.officielebekendmakingen.nl/stcrt-2014-4130.html"
+   },
+   {
+    "datum": "2026-09-14",
+    "type": "voornemen/NRD",
+    "blad": "Provinciaal blad",
+    "link": "https://zoek.officielebekendmakingen.nl/prb-2026-15611.html"
+   }
+  ],
+  "documenten": [
+   {
+    "soort": "MER",
+    "titel": "MER — 2052-056mer-deel1",
+    "link": "https://pas.commissiemer.nl/files/nl/2052/2052-056mer-deel1.pdf"
+   },
+   {
+    "soort": "startnotitie",
+    "titel": "startnotitie — 2052-02sn_1",
+    "link": "https://pas.commissiemer.nl/files/nl/2052/2052-02sn_1.pdf"
+   },
+   {
+    "soort": "richtlijnen",
+    "titel": "richtlijnen — a2052rl",
+    "link": "https://pas.commissiemer.nl/files/nl/2052/a2052rl.pdf"
+   },
+   {
+    "soort": "toetsingsadvies",
+    "titel": "toetsingsadvies — a2052ts",
+    "link": "https://pas.commissiemer.nl/files/nl/2052/a2052ts.pdf"
+   },
+   {
+    "soort": "MER-bijlage",
+    "titel": "MER-bijlage — 2052-061faunaonderzoek",
+    "link": "https://pas.commissiemer.nl/files/nl/2052/2052-061faunaonderzoek.pdf"
+   },
+   {
+    "soort": "MER-bijlage",
+    "titel": "MER-bijlage — 2052-058luchtkwaliteitonderzoek",
+    "link": "https://pas.commissiemer.nl/files/nl/2052/2052-058luchtkwaliteitonderzoek.pdf"
+   }
+  ],
+  "onderliggendeRegelingen": [],
+  "bevoegdGezagUniform": "Provincie Flevoland",
+  "bronhouderCode": "pv24"
+ },
+ {
+  "id": "kanaalzone-noord-gemeente-apeldoorn",
+  "titel": "Kanaalzone Noord, gemeente Apeldoorn",
+  "bevoegdGezag": "Gemeente Apeldoorn",
+  "initiatiefnemer": "Gemeente Apeldoorn",
+  "instrument": "omgevingsplan",
+  "provincie": "Gelderland",
+  "coord": [
+   52.1899,
+   5.9219
+  ],
+  "events": [
+   {
+    "datum": "2025-12-23",
+    "type": "terinzage MER",
+    "blad": "Gemeenteblad",
+    "link": "https://zoek.officielebekendmakingen.nl/gmb-2025-559606.html"
+   },
+   {
+    "datum": "2026-09-09",
+    "type": "mer-beoordeling",
+    "blad": "Gemeenteblad",
+    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-418845.html"
+   }
+  ],
+  "documenten": [
+   {
+    "soort": "MER",
+    "titel": "MER — bijlage-iv-omgang-advies-commissie-mer",
+    "link": "https://pas.commissiemer.nl/files/nl/3770/bijlage-iv-omgang-advies-commissie-mer.pdf"
+   },
+   {
+    "soort": "startnotitie",
+    "titel": "startnotitie — a3770rd",
+    "link": "https://pas.commissiemer.nl/files/nl/3770/a3770rd.pdf"
+   },
+   {
+    "soort": "toetsingsadvies",
+    "titel": "toetsingsadvies — a3770ts",
+    "link": "https://pas.commissiemer.nl/files/nl/3770/a3770ts.pdf"
+   },
+   {
+    "soort": "MER-bijlage",
+    "titel": "MER-bijlage — bijlage-i-beleidskader",
+    "link": "https://pas.commissiemer.nl/files/nl/3770/bijlage-i-beleidskader.pdf"
+   },
+   {
+    "soort": "MER-bijlage",
+    "titel": "MER-bijlage — bijlage-xv-deelrapport-water",
+    "link": "https://pas.commissiemer.nl/files/nl/3770/bijlage-xv-deelrapport-water.pdf"
+   }
+  ],
+  "onderliggendeRegelingen": [
+   {
+    "opschrift": "Omgevingsplan gemeente Apeldoorn",
+    "documenttype": "Omgevingsplan",
+    "methode": "bronhouder+documenttype",
+    "zekerheid": 0.9,
+    "link": "https://identifier.overheid.nl/akn/nl/act/gm0200/2020/omgevingsplan"
+   }
+  ],
+  "bevoegdGezagUniform": "gemeente Apeldoorn",
+  "bronhouderCode": "gm0200"
+ },
+ {
   "id": "drinkwaterverbinding-overijssel",
   "titel": "Drinkwaterverbinding Overijssel",
   "bevoegdGezag": "Provincie Overijssel",
@@ -132,53 +310,6 @@ export const trajecten = [
   "bronhouderCode": null
  },
  {
-  "id": "evolution-terminals-b-v-te-vlissingen",
-  "titel": "Evolution Terminals B.V. (te Vlissingen)",
-  "bevoegdGezag": "Provincie Zeeland, Provincie Zeeland",
-  "initiatiefnemer": "Evolution Terminals BV",
-  "instrument": "overig",
-  "provincie": "Zeeland",
-  "coord": [
-   51.478,
-   3.815
-  ],
-  "events": [
-   {
-    "datum": "2024-01-10",
-    "type": "mer-beoordeling",
-    "blad": "Provinciaal blad",
-    "link": "https://zoek.officielebekendmakingen.nl/prb-2024-362.html"
-   },
-   {
-    "datum": "2024-02-21",
-    "type": "mer-beoordeling",
-    "blad": "Provinciaal blad",
-    "link": "https://zoek.officielebekendmakingen.nl/prb-2024-2213.html"
-   },
-   {
-    "datum": "2026-04-30",
-    "type": "terinzage MER",
-    "blad": "Provinciaal blad",
-    "link": "https://zoek.officielebekendmakingen.nl/prb-2026-7303.html"
-   }
-  ],
-  "documenten": [
-   {
-    "soort": "MER-bijlage",
-    "titel": "MER-bijlage — 013465-3802-bijlagenoverzicht-20231201-v10",
-    "link": "https://pas.commissiemer.nl/files/nl/3802/013465-3802-bijlagenoverzicht-20231201-v10.pdf"
-   },
-   {
-    "soort": "MER-bijlage",
-    "titel": "MER-bijlage — 013454-3802-013-mra-etbv-bijl-7-onderzoek-steigers",
-    "link": "https://pas.commissiemer.nl/files/nl/3802/013454-3802-013-mra-etbv-bijl-7-onderzoek-steigers.pdf"
-   }
-  ],
-  "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Zeeland",
-  "bronhouderCode": "pv29"
- },
- {
   "id": "dijkversterking-streefkerk-ameide-fort-everdingen",
   "titel": "Dijkversterking Streefkerk - Ameide - Fort Everdingen",
   "bevoegdGezag": "Provincie Utrecht, Gedeputeerde Staten van Utrecht",
@@ -205,8 +336,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "dijkversterking-zijpkade-fort-everdingen",
@@ -240,8 +371,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "dijkversterking-moerdijk-drimmelen",
@@ -332,8 +463,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "rondweg-lelystad-zuid",
@@ -417,64 +548,6 @@ export const trajecten = [
   "onderliggendeRegelingen": [],
   "bevoegdGezagUniform": "Provincie Noord-Holland",
   "bronhouderCode": "pv27"
- },
- {
-  "id": "kanaalzone-noord-gemeente-apeldoorn",
-  "titel": "Kanaalzone Noord, gemeente Apeldoorn",
-  "bevoegdGezag": "Gemeente Apeldoorn",
-  "initiatiefnemer": "Gemeente Apeldoorn",
-  "instrument": "omgevingsplan",
-  "provincie": "Gelderland",
-  "coord": [
-   52.1899,
-   5.9219
-  ],
-  "events": [
-   {
-    "datum": "2025-12-23",
-    "type": "terinzage MER",
-    "blad": "Gemeenteblad",
-    "link": "https://zoek.officielebekendmakingen.nl/gmb-2025-559606.html"
-   }
-  ],
-  "documenten": [
-   {
-    "soort": "MER",
-    "titel": "MER — bijlage-iv-omgang-advies-commissie-mer",
-    "link": "https://pas.commissiemer.nl/files/nl/3770/bijlage-iv-omgang-advies-commissie-mer.pdf"
-   },
-   {
-    "soort": "startnotitie",
-    "titel": "startnotitie — a3770rd",
-    "link": "https://pas.commissiemer.nl/files/nl/3770/a3770rd.pdf"
-   },
-   {
-    "soort": "toetsingsadvies",
-    "titel": "toetsingsadvies — a3770ts",
-    "link": "https://pas.commissiemer.nl/files/nl/3770/a3770ts.pdf"
-   },
-   {
-    "soort": "MER-bijlage",
-    "titel": "MER-bijlage — bijlage-i-beleidskader",
-    "link": "https://pas.commissiemer.nl/files/nl/3770/bijlage-i-beleidskader.pdf"
-   },
-   {
-    "soort": "MER-bijlage",
-    "titel": "MER-bijlage — bijlage-xv-deelrapport-water",
-    "link": "https://pas.commissiemer.nl/files/nl/3770/bijlage-xv-deelrapport-water.pdf"
-   }
-  ],
-  "onderliggendeRegelingen": [
-   {
-    "opschrift": "Omgevingsplan gemeente Apeldoorn",
-    "documenttype": "Omgevingsplan",
-    "methode": "bronhouder+documenttype",
-    "zekerheid": 0.9,
-    "link": "https://identifier.overheid.nl/akn/nl/act/gm0200/2020/omgevingsplan"
-   }
-  ],
-  "bevoegdGezagUniform": "gemeente Apeldoorn",
-  "bronhouderCode": "gm0200"
  },
  {
   "id": "uitbreiding-vergistingsinstallatie-bio-energy-coevorden-bv",
@@ -1947,8 +2020,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "omgevingsprogramma-noord-iv-gemeente-meppel",
@@ -1989,11 +2062,11 @@ export const trajecten = [
   ],
   "onderliggendeRegelingen": [
    {
-    "opschrift": "Noord",
+    "opschrift": "TAM-omgevingsplan Inlussing station Meppel Noord",
     "documenttype": "bestemmingsplan",
     "methode": "wro-naam",
     "zekerheid": 0.5,
-    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0119.Noord-BPC1"
+    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0119.TAMInlussingNoord-TOC1"
    }
   ],
   "bevoegdGezagUniform": "gemeente Meppel",
@@ -2271,8 +2344,8 @@ export const trajecten = [
     "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0344.BPWINDRIJNENREIJER-VA01"
    }
   ],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "bestemmingsplan-buitengebied-gemeente-emmen",
@@ -2330,11 +2403,11 @@ export const trajecten = [
   ],
   "onderliggendeRegelingen": [
    {
-    "opschrift": "Buitengebied Nieuw-Schoonebeek Waterschap Vechtstromen",
+    "opschrift": "Buitengebied gemeente Schoonebeek",
     "documenttype": "bestemmingsplan",
     "methode": "wro-naam",
     "zekerheid": 1.0,
-    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0114.2021050-B701"
+    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.01140000.PCP98001-"
    }
   ],
   "bevoegdGezagUniform": "gemeente Emmen",
@@ -2492,8 +2565,8 @@ export const trajecten = [
     "link": "https://identifier.overheid.nl/akn/nl/act/pv26/2025/2_37"
    }
   ],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "actualisatie-programma-wonen-en-werken-provincie-utrecht",
@@ -2557,8 +2630,8 @@ export const trajecten = [
     "link": "https://identifier.overheid.nl/akn/nl/act/pv26/2025/2_37"
    }
   ],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "uitbreiding-pluimveeslachterij-te-dedemsvaart",
@@ -3105,8 +3178,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "ontwikkeling-buurtschap-crailo",
@@ -3761,7 +3834,7 @@ export const trajecten = [
     "documenttype": "bestemmingsplan",
     "methode": "wro-naam",
     "zekerheid": 1.0,
-    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.1674.2100BUITENGEBIEDW-0401"
+    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.1674.2100BUITENGEBIEDW-0601"
    }
   ],
   "bevoegdGezagUniform": "gemeente Roosendaal",
@@ -4621,8 +4694,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "bestemmingsplan-landelijk-gebied-lopik",
@@ -4705,8 +4778,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "windpark-oude-mol-strijensas",
@@ -5314,11 +5387,11 @@ export const trajecten = [
   ],
   "onderliggendeRegelingen": [
    {
-    "opschrift": "Buitengebied Best 2021",
+    "opschrift": "Buitengebied 1982",
     "documenttype": "bestemmingsplan",
     "methode": "wro-naam",
     "zekerheid": 1.0,
-    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0753.bpBuitengebied-VG02"
+    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.07530000bpBG198202-"
    }
   ],
   "bevoegdGezagUniform": "gemeente Best",
@@ -5371,8 +5444,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "wijziging-luchthavenbesluit-eindhoven",
@@ -5504,8 +5577,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "regionaal-bedrijvenpark-laarakker-zuid",
@@ -7024,11 +7097,11 @@ export const trajecten = [
   ],
   "onderliggendeRegelingen": [
    {
-    "opschrift": "Buitengebied herziening 2016",
+    "opschrift": "Buitengebied herziening 2021, Uiterwaarden Wamel, Dreumel, Heerewaarden",
     "documenttype": "bestemmingsplan",
     "methode": "wro-naam",
     "zekerheid": 1.0,
-    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0263.BP1134-VG01"
+    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0263.BP1230-VG01"
    }
   ],
   "bevoegdGezagUniform": "gemeente Maasdriel",
@@ -8041,7 +8114,15 @@ export const trajecten = [
     "link": "https://pas.commissiemer.nl/files/nl/3321/milieueffectrapport.pdf"
    }
   ],
-  "onderliggendeRegelingen": [],
+  "onderliggendeRegelingen": [
+   {
+    "opschrift": "TAM-omgevingsplan Hoofdstuk 22ax Groot Panorama 34-36 Beekbergen en Dalenk 22 Loenen",
+    "documenttype": "bestemmingsplan",
+    "methode": "wro-naam",
+    "zekerheid": 0.67,
+    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0200.tam0051-vas1"
+   }
+  ],
   "bevoegdGezagUniform": "gemeente Apeldoorn",
   "bronhouderCode": "gm0200"
  },
@@ -8241,7 +8322,15 @@ export const trajecten = [
     "link": "https://pas.commissiemer.nl/files/nl/3051/leefomgevingskwalitet-effectrapportage-overijssel.pdf"
    }
   ],
-  "onderliggendeRegelingen": [],
+  "onderliggendeRegelingen": [
+   {
+    "opschrift": "Omgevingsvisie 'Overijssel voor en met elkaar!'",
+    "documenttype": "Omgevingsvisie",
+    "methode": "bronhouder+documenttype",
+    "zekerheid": 0.9,
+    "link": "https://identifier.overheid.nl/akn/nl/act/pv23/2025/omgevingsvisie"
+   }
+  ],
   "bevoegdGezagUniform": "Provincie Overijssel",
   "bronhouderCode": "pv23"
  },
@@ -8341,11 +8430,11 @@ export const trajecten = [
   ],
   "onderliggendeRegelingen": [
    {
-    "opschrift": "Buitengebied Borne, herziening bosaanleg Hoge Horst, Dashorsterweg en Hertmerweg",
+    "opschrift": "TAM-omgevingsplan H22D Buitengebied Retraitehuisweg ong.",
     "documenttype": "bestemmingsplan",
     "methode": "wro-naam",
     "zekerheid": 1.0,
-    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0147.BpBG2014hz022-vg01"
+    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0147.TAM22DRETRAITE-vg01"
    }
   ],
   "bevoegdGezagUniform": "gemeente Borne",
@@ -9645,61 +9734,6 @@ export const trajecten = [
   "bronhouderCode": "pv27"
  },
  {
-  "id": "ontwikkeling-flevokust-lelystad",
-  "titel": "Ontwikkeling Flevokust Lelystad",
-  "bevoegdGezag": "Provincie Flevoland",
-  "initiatiefnemer": "Provincie Flevoland",
-  "instrument": "overig",
-  "provincie": "Flevoland",
-  "coord": [
-   52.5502,
-   5.5146
-  ],
-  "events": [
-   {
-    "datum": "2014-02-12",
-    "type": "voornemen/NRD",
-    "blad": "Staatscourant",
-    "link": "https://zoek.officielebekendmakingen.nl/stcrt-2014-4130.html"
-   }
-  ],
-  "documenten": [
-   {
-    "soort": "MER",
-    "titel": "MER — 2052-056mer-deel1",
-    "link": "https://pas.commissiemer.nl/files/nl/2052/2052-056mer-deel1.pdf"
-   },
-   {
-    "soort": "startnotitie",
-    "titel": "startnotitie — 2052-02sn_1",
-    "link": "https://pas.commissiemer.nl/files/nl/2052/2052-02sn_1.pdf"
-   },
-   {
-    "soort": "richtlijnen",
-    "titel": "richtlijnen — a2052rl",
-    "link": "https://pas.commissiemer.nl/files/nl/2052/a2052rl.pdf"
-   },
-   {
-    "soort": "toetsingsadvies",
-    "titel": "toetsingsadvies — a2052ts",
-    "link": "https://pas.commissiemer.nl/files/nl/2052/a2052ts.pdf"
-   },
-   {
-    "soort": "MER-bijlage",
-    "titel": "MER-bijlage — 2052-061faunaonderzoek",
-    "link": "https://pas.commissiemer.nl/files/nl/2052/2052-061faunaonderzoek.pdf"
-   },
-   {
-    "soort": "MER-bijlage",
-    "titel": "MER-bijlage — 2052-058luchtkwaliteitonderzoek",
-    "link": "https://pas.commissiemer.nl/files/nl/2052/2052-058luchtkwaliteitonderzoek.pdf"
-   }
-  ],
-  "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Flevoland",
-  "bronhouderCode": "pv24"
- },
- {
   "id": "bestemmingsplan-dorado-beach-te-olburgen-gemeente-bronckhorst",
   "titel": "Bestemmingsplan Dorado Beach te Olburgen (gemeente Bronckhorst)",
   "bevoegdGezag": "Gemeente Bronckhorst",
@@ -10980,11 +11014,11 @@ export const trajecten = [
   ],
   "onderliggendeRegelingen": [
    {
-    "opschrift": "Appelscha - Boerestreek",
+    "opschrift": "BP Appelscha Boerestreek 1996",
     "documenttype": "bestemmingsplan",
     "methode": "wro-naam",
     "zekerheid": 0.5,
-    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0085.Boerestreek-VG01"
+    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.00850000WVKamelenmarkt-"
    }
   ],
   "bevoegdGezagUniform": "gemeente Ooststellingwerf",
@@ -11722,8 +11756,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "verandering-inrichting-botlek-tank-terminal-b-v-te-rotterdam",
@@ -11941,11 +11975,11 @@ export const trajecten = [
   ],
   "onderliggendeRegelingen": [
    {
-    "opschrift": "Bestemmingsplan Buitengebied Winterswijk, partiële herziening locatie Grijsen Brinkheurne",
+    "opschrift": "Buitengebied Oost",
     "documenttype": "bestemmingsplan",
     "methode": "wro-naam",
     "zekerheid": 1.0,
-    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0294.BP1009BGGRIJSSEN-VA01"
+    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.02940002BGBUITENOOST-"
    }
   ],
   "bevoegdGezagUniform": "gemeente Winterswijk",
@@ -13750,11 +13784,11 @@ export const trajecten = [
   ],
   "onderliggendeRegelingen": [
    {
-    "opschrift": "Buitengebied Oude IJsselstreek 2017",
+    "opschrift": "TAM-omgevingsplan Buitengebied, locatie Molenweg 19 en Den Dam 2 Breedenbroek",
     "documenttype": "bestemmingsplan",
     "methode": "wro-naam",
     "zekerheid": 1.0,
-    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.1509.BP000100-VA02"
+    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.1509.OP000005-VA01"
    }
   ],
   "bevoegdGezagUniform": "gemeente Oude IJsselstreek",
@@ -14086,11 +14120,11 @@ export const trajecten = [
   ],
   "onderliggendeRegelingen": [
    {
-    "opschrift": "Axelse Vlakte, Finlandweg",
+    "opschrift": "Axelse Vlakte, Finlandweg ongenummerd",
     "documenttype": "bestemmingsplan",
     "methode": "wro-naam",
     "zekerheid": 0.75,
-    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0715.BPAXVL04-VG01"
+    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0715.BPAXVL10-VG01"
    }
   ],
   "bevoegdGezagUniform": "gemeente Terneuzen",
@@ -15263,7 +15297,15 @@ export const trajecten = [
     "link": "https://pas.commissiemer.nl/files/nl/3201/bijlage-deel-b-factsheets-economie.pdf"
    }
   ],
-  "onderliggendeRegelingen": [],
+  "onderliggendeRegelingen": [
+   {
+    "opschrift": "Omgevingsvisie voor Gemeente Noordwijk",
+    "documenttype": "Omgevingsvisie",
+    "methode": "bronhouder+documenttype",
+    "zekerheid": 0.9,
+    "link": "https://identifier.overheid.nl/akn/nl/act/gm0575/2020/omgevingsvisie"
+   }
+  ],
   "bevoegdGezagUniform": "gemeente Noordwijk",
   "bronhouderCode": "gm0575"
  },
@@ -15819,8 +15861,8 @@ export const trajecten = [
     "link": "https://identifier.overheid.nl/akn/nl/act/pv26/2023/omgevingsvisie"
    }
   ],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "beter-bereikbaar-wageningen",
@@ -16294,8 +16336,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "energielandgoed-wells-meer-gemeente-bergen",
@@ -18834,11 +18876,11 @@ export const trajecten = [
   ],
   "onderliggendeRegelingen": [
    {
-    "opschrift": "Herstelbesluit Buitengebied Someren - Deelgebied 2",
+    "opschrift": "Herstelbesluit Buitengebied Someren - Deelgebied 4 (Gebergte 6)",
     "documenttype": "bestemmingsplan",
     "methode": "wro-naam",
     "zekerheid": 1.0,
-    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0847.BP02018021-VS02"
+    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0847.BP02021009-VS02"
    }
   ],
   "bevoegdGezagUniform": "gemeente Someren",
@@ -19658,8 +19700,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "voetbalcomplex-egmond-aan-den-hoef-en-vrijkomende-locaties",
@@ -21834,11 +21876,11 @@ export const trajecten = [
   ],
   "onderliggendeRegelingen": [
    {
-    "opschrift": "Herstelbesluit Buitengebied Someren - Deelgebied 2",
+    "opschrift": "Herstelbesluit Buitengebied Someren - Deelgebied 4 (Gebergte 6)",
     "documenttype": "bestemmingsplan",
     "methode": "wro-naam",
     "zekerheid": 0.67,
-    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0847.BP02018021-VS02"
+    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0847.BP02021009-VS02"
    }
   ],
   "bevoegdGezagUniform": "gemeente Someren",
@@ -22030,11 +22072,11 @@ export const trajecten = [
   ],
   "onderliggendeRegelingen": [
    {
-    "opschrift": "Gemert- Bakel Buitengebied 2010",
+    "opschrift": "TAM-omgevingsplan Hoofdstuk 22h Buitengebied Bakelsebrug 10",
     "documenttype": "bestemmingsplan",
     "methode": "wro-naam",
     "zekerheid": 1.0,
-    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.1652.Buitengebied2010-VA01"
+    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.1652.TAMBakelsebrug10-VA01"
    }
   ],
   "bevoegdGezagUniform": "gemeente Gemert-Bakel",
@@ -22098,8 +22140,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "verkenning-aanlanding-windenergie-op-zee-vawoz",
@@ -22249,11 +22291,11 @@ export const trajecten = [
   ],
   "onderliggendeRegelingen": [
    {
-    "opschrift": "Herstelbesluit Buitengebied Someren - Deelgebied 2",
+    "opschrift": "Herstelbesluit Buitengebied Someren - Deelgebied 4 (Gebergte 6)",
     "documenttype": "bestemmingsplan",
     "methode": "wro-naam",
     "zekerheid": 1.0,
-    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0847.BP02018021-VS02"
+    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0847.BP02021009-VS02"
    }
   ],
   "bevoegdGezagUniform": "gemeente Someren",
@@ -22372,7 +22414,15 @@ export const trajecten = [
     "link": "https://pas.commissiemer.nl/files/nl/3474/omgevingseffectrapport-geertruidenberg-definitief.pdf"
    }
   ],
-  "onderliggendeRegelingen": [],
+  "onderliggendeRegelingen": [
+   {
+    "opschrift": "Omgevingsvisie Geertruidenberg",
+    "documenttype": "Omgevingsvisie",
+    "methode": "bronhouder+documenttype",
+    "zekerheid": 0.9,
+    "link": "https://identifier.overheid.nl/akn/nl/act/gm0779/2026/Regelingac7d258785f54232a994f275c1aff6c4"
+   }
+  ],
   "bevoegdGezagUniform": "gemeente Geertruidenberg",
   "bronhouderCode": "gm0779"
  },
@@ -22941,7 +22991,15 @@ export const trajecten = [
     "link": "https://pas.commissiemer.nl/files/nl/3244/bijlage-3-onderzoek-geur-en-fijnstof.pdf"
    }
   ],
-  "onderliggendeRegelingen": [],
+  "onderliggendeRegelingen": [
+   {
+    "opschrift": "Bestemmingsplan Buitengebied en Koedijk",
+    "documenttype": "bestemmingsplan",
+    "methode": "wro-naam",
+    "zekerheid": 1.0,
+    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.04160000BPBGB2007va01-"
+   }
+  ],
   "bevoegdGezagUniform": "gemeente Langedijk",
   "bronhouderCode": "gm0416"
  },
@@ -25009,11 +25067,11 @@ export const trajecten = [
   ],
   "onderliggendeRegelingen": [
    {
-    "opschrift": "Omgevingsvisie Limburg",
+    "opschrift": "Provinciale Omgevingsvisie Limburg",
     "documenttype": "Omgevingsvisie",
     "methode": "bronhouder+documenttype",
     "zekerheid": 0.9,
-    "link": "https://identifier.overheid.nl/akn/nl/act/pv31/2023/omgevingsvisie"
+    "link": "https://identifier.overheid.nl/akn/nl/act/pv31/2025/ProvincialeOmgevingsvisieLimburg"
    }
   ],
   "bevoegdGezagUniform": "Waterschap Limburg",
@@ -25405,8 +25463,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "omgevingsvisie-barneveld-2040",
@@ -25756,8 +25814,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "dijkversterking-koehool-lauwersmeer",
@@ -26101,8 +26159,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "windparken-willem-annapolder-en-landmanslust-gemeente-kapelle",
@@ -27140,8 +27198,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "provinciaal-afvalstoffenplan-pap-drenthe",
@@ -27323,8 +27381,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "woningbouw-etten-leur-noord",
@@ -27849,8 +27907,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "afvalberging-lickebaert-te-vlaardingen",
@@ -30407,11 +30465,11 @@ export const trajecten = [
   ],
   "onderliggendeRegelingen": [
    {
-    "opschrift": "Buitengebied Twenterand",
+    "opschrift": "Buitengebied, herziening 2005",
     "documenttype": "bestemmingsplan",
     "methode": "wro-naam",
     "zekerheid": 1.0,
-    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.1700.201520BPBGMP-vas1"
+    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.17000000PDFBG2005-"
    }
   ],
   "bevoegdGezagUniform": "gemeente Twenterand",
@@ -30655,7 +30713,7 @@ export const trajecten = [
     "documenttype": "bestemmingsplan",
     "methode": "wro-naam",
     "zekerheid": 1.0,
-    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0880.BP9579400000-0401"
+    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.08800000BP1496210000-"
    }
   ],
   "bevoegdGezagUniform": "gemeente Wormerland",
@@ -32034,7 +32092,7 @@ export const trajecten = [
     "documenttype": "bestemmingsplan",
     "methode": "wro-naam",
     "zekerheid": 1.0,
-    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.1952.bpmigbuitengebied-va01"
+    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.1952.bpmigbuitengebied-va02"
    }
   ],
   "bevoegdGezagUniform": "gemeente Midden-Groningen",
@@ -32543,8 +32601,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "uitbreiding-afvalstortplaats-uden",
@@ -34049,7 +34107,15 @@ export const trajecten = [
     "link": "https://pas.commissiemer.nl/files/nl/3768/20250613-omgevingseffectrapportage-omgevingsvisie-almere.pdf"
    }
   ],
-  "onderliggendeRegelingen": [],
+  "onderliggendeRegelingen": [
+   {
+    "opschrift": "Omgevingsvisie Almere 2050. Behouden, versterken en vernieuwen voor een gezonde toekomst",
+    "documenttype": "Omgevingsvisie",
+    "methode": "bronhouder+documenttype",
+    "zekerheid": 0.9,
+    "link": "https://identifier.overheid.nl/akn/nl/act/gm0034/2025/weksetomgevingsvisie"
+   }
+  ],
   "bevoegdGezagUniform": "gemeente Almere",
   "bronhouderCode": "gm0034"
  },
@@ -35041,8 +35107,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "modernisering-clauscentrale-eenheid-a-d-te-maasbracht",
@@ -35636,8 +35702,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "kalvergierbewerkingsinstallatie-barneveld",
@@ -36109,8 +36175,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "rijksweg-58-schoondijke-sluis",
@@ -36816,8 +36882,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "woningbouw-in-het-hal-gebied-heerhuigowaard-alkmaar-langedijk",
@@ -41447,8 +41513,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "integrale-huisvuilverwerking-leiden-e-o",
@@ -41592,8 +41658,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "grondreinigingsinstallatie-heidemij-moerdijk",
@@ -42468,11 +42534,11 @@ export const trajecten = [
   ],
   "onderliggendeRegelingen": [
    {
-    "opschrift": "Buitengebied 2023",
+    "opschrift": "TAM-omgevingsplan Buitengebied veegplan 2026",
     "documenttype": "bestemmingsplan",
     "methode": "wro-naam",
     "zekerheid": 0.5,
-    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.1667.BPBbuit0083-VAST"
+    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.1667.BPGveeg5019-VAST"
    }
   ],
   "bevoegdGezagUniform": "gemeente Reusel-De Mierden",
@@ -43102,11 +43168,11 @@ export const trajecten = [
   ],
   "onderliggendeRegelingen": [
    {
-    "opschrift": "Omgevingsvisie Limburg",
+    "opschrift": "Provinciale Omgevingsvisie Limburg",
     "documenttype": "Omgevingsvisie",
     "methode": "bronhouder+documenttype",
     "zekerheid": 0.9,
-    "link": "https://identifier.overheid.nl/akn/nl/act/pv31/2023/omgevingsvisie"
+    "link": "https://identifier.overheid.nl/akn/nl/act/pv31/2025/ProvincialeOmgevingsvisieLimburg"
    }
   ],
   "bevoegdGezagUniform": "Waterschap Limburg",
@@ -43986,7 +44052,15 @@ export const trajecten = [
     "link": "https://pas.commissiemer.nl/files/nl/3997/bijlage-1-infonota-raad-ontwerp-omgevingsvisie-wageningen-09122025.pdf"
    }
   ],
-  "onderliggendeRegelingen": [],
+  "onderliggendeRegelingen": [
+   {
+    "opschrift": "Omgevingsvisie gemeente wageningen",
+    "documenttype": "Omgevingsvisie",
+    "methode": "bronhouder+documenttype",
+    "zekerheid": 0.9,
+    "link": "https://identifier.overheid.nl/akn/nl/act/gm0289/2026/omgevingsvisie"
+   }
+  ],
   "bevoegdGezagUniform": "gemeente Wageningen",
   "bronhouderCode": "gm0289"
  },
@@ -44989,8 +45063,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "uitwerkingsplan-4e-spaarbekken-biesbosch",
@@ -45835,8 +45909,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "landinrichting-drachten",
@@ -48210,8 +48284,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "dijkversterking-enkhuizen-hoorn",
@@ -49004,8 +49078,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "heroverweging-autowrakkenbeleid-provincie-flevoland",
@@ -55684,8 +55758,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "woningbouw-en-bedrijventerrein-bavel-zuid-en-lijndonk-tervoort",
@@ -61059,8 +61133,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "winning-van-aardgas-in-het-nederlandse-deel-van-het-continentaal-plat-blok-g17",
@@ -62254,8 +62328,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "regionaal-bedrijventerrein-horst-noord-gemeente-ermelo",
@@ -65905,8 +65979,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "bp-industrieterrein-luchthaven-lelystad",
@@ -66070,8 +66144,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "uitbreiding-olieopslagterminal-vopak-te-rotterdam-europoort",
@@ -66132,11 +66206,11 @@ export const trajecten = [
   ],
   "onderliggendeRegelingen": [
    {
-    "opschrift": "Buitengebied Hof van Twente, herziening hoogspanning tracé Almelo – Hengelo",
+    "opschrift": "Buitengebied Hof van Twente, herziening Winterkamperweg 30 Markelo",
     "documenttype": "bestemmingsplan",
     "methode": "wro-naam",
     "zekerheid": 0.67,
-    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.1735.BGxhoogspanAH-VS10"
+    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.1735.BGxWintkmpwg30-VS10"
    }
   ],
   "bevoegdGezagUniform": "gemeente Hof van Twente",
@@ -66237,7 +66311,15 @@ export const trajecten = [
     "link": "https://pas.commissiemer.nl/files/nl/2066/2066-086planmer.pdf"
    }
   ],
-  "onderliggendeRegelingen": [],
+  "onderliggendeRegelingen": [
+   {
+    "opschrift": "Omgevingsvisie 'Overijssel voor en met elkaar!'",
+    "documenttype": "Omgevingsvisie",
+    "methode": "bronhouder+documenttype",
+    "zekerheid": 0.9,
+    "link": "https://identifier.overheid.nl/akn/nl/act/pv23/2025/omgevingsvisie"
+   }
+  ],
   "bevoegdGezagUniform": "Provincie Overijssel",
   "bronhouderCode": "pv23"
  },
@@ -66323,11 +66405,11 @@ export const trajecten = [
   ],
   "onderliggendeRegelingen": [
    {
-    "opschrift": "Het Opbroek fase 1, Rijssen",
+    "opschrift": "TAM-omgevingsplan Hoofdstuk 22ai Wonen Rijssen, actualisatie Opbroek Oost fases 2, 3 en 4",
     "documenttype": "bestemmingsplan",
     "methode": "wro-naam",
     "zekerheid": 0.5,
-    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.1742.BPRW2011003-0401"
+    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.1742.TAMRW2025004-0401"
    }
   ],
   "bevoegdGezagUniform": "gemeente Rijssen-Holten",
@@ -67199,11 +67281,11 @@ export const trajecten = [
   ],
   "onderliggendeRegelingen": [
    {
-    "opschrift": "bestemmingsplan Buitengebied",
+    "opschrift": "Bestemmingsplan Buitengebied 2000",
     "documenttype": "bestemmingsplan",
     "methode": "wro-naam",
     "zekerheid": 1.0,
-    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0158.BP1036-0011"
+    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.01580000BP1000-"
    }
   ],
   "bevoegdGezagUniform": "gemeente Haaksbergen",
@@ -68183,11 +68265,11 @@ export const trajecten = [
   ],
   "onderliggendeRegelingen": [
    {
-    "opschrift": "Buitengebied 2013 (incl. Lint Oosteind), Herziening 9 (fietspad Weth.van Dijklaan en Hoevestraat)",
+    "opschrift": "Bestemmingsplan Buitengebied 2013 (incl. Lint Oosteind), herziening 26 (Hoevestraat 17)",
     "documenttype": "bestemmingsplan",
     "methode": "wro-naam",
     "zekerheid": 1.0,
-    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0826.BSPhz9BG2013-VA01"
+    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0826.BSPhz26BG2013-VA01"
    }
   ],
   "bevoegdGezagUniform": "gemeente Oosterhout",
@@ -68257,11 +68339,11 @@ export const trajecten = [
   ],
   "onderliggendeRegelingen": [
    {
-    "opschrift": "Buitengebied 2013",
+    "opschrift": "Herstelbesluit Buitengebied Someren - Deelgebied 4 (Gebergte 6)",
     "documenttype": "bestemmingsplan",
     "methode": "wro-naam",
     "zekerheid": 1.0,
-    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0847.BP02012005-VS01"
+    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0847.BP02021009-VS02"
    }
   ],
   "bevoegdGezagUniform": "gemeente Someren",
@@ -70075,11 +70157,11 @@ export const trajecten = [
   ],
   "onderliggendeRegelingen": [
    {
-    "opschrift": "Buitengebied 2013",
+    "opschrift": "TAM-omgevingsplan Buitengebied, locatie Zesroedenstraat 4 Duiven",
     "documenttype": "bestemmingsplan",
     "methode": "wro-naam",
     "zekerheid": 1.0,
-    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0226.BPBuitengebied-VS02"
+    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0226.OPBUITENGEBIED035-VS01"
    }
   ],
   "bevoegdGezagUniform": "gemeente Duiven",
@@ -70286,8 +70368,8 @@ export const trajecten = [
     "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.9926.SV1212PRS-VA01"
    }
   ],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "bestemmingsplan-buitengebied-noord-en-kloosterstraat",
@@ -70777,8 +70859,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "bestemmingsplan-natuurgebied-veluwe-gemeente-ede",
@@ -70806,11 +70888,11 @@ export const trajecten = [
   ],
   "onderliggendeRegelingen": [
    {
-    "opschrift": "Partiële herziening 2020, 1e ronde, Agrarisch Buitengebied en Natuurgebied Veluwe gemeente Ede",
+    "opschrift": "TAM-omgevingsplan Hoofdstuk 22r Partiële herziening 2025, 2e ronde, Agrarisch Buitengebied en Natuurgebied Veluwe gemeente Ede",
     "documenttype": "bestemmingsplan",
     "methode": "wro-naam",
     "zekerheid": 1.0,
-    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0228.BP2020AGBG0001-0301"
+    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0228.TO2025AGBG0006-0301"
    }
   ],
   "bevoegdGezagUniform": "gemeente Ede",
@@ -71941,11 +72023,11 @@ export const trajecten = [
   ],
   "onderliggendeRegelingen": [
    {
-    "opschrift": "TAM-omgevingsplan Hoofdstuk 22b 'Buitengebied, Paulinaweg 12 (Biervliet)'",
+    "opschrift": "TAM-omgevingsplan Hoofdstuk 22i Buitengebied, Veer 54-55",
     "documenttype": "bestemmingsplan",
     "methode": "wro-naam",
     "zekerheid": 1.0,
-    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0715.TAMBG92-VG01"
+    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0715.TAMBG98-VG01"
    }
   ],
   "bevoegdGezagUniform": "gemeente Terneuzen",
@@ -72014,8 +72096,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "bestemmingsplan-buitengebied-kampen",
@@ -72490,11 +72572,11 @@ export const trajecten = [
   ],
   "onderliggendeRegelingen": [
    {
-    "opschrift": "Buitengebied - 2012 2e wijziging (Bokkenstraat 5-5a en Nieuwestraat 5)",
+    "opschrift": "Parapluherziening Buitengebied Doetinchem",
     "documenttype": "bestemmingsplan",
     "methode": "wro-naam",
     "zekerheid": 1.0,
-    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0222.R07W302A-0002"
+    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0222000011062009PDF-"
    }
   ],
   "bevoegdGezagUniform": "gemeente Doetinchem",
@@ -73745,11 +73827,11 @@ export const trajecten = [
   ],
   "onderliggendeRegelingen": [
    {
-    "opschrift": "Buitengebied Bladel 2014, eerste herziening 2016",
+    "opschrift": "Bestemmingsplan Buitengebied 1998 Sportpark De Smagtenbocht Bladel",
     "documenttype": "bestemmingsplan",
     "methode": "wro-naam",
     "zekerheid": 1.0,
-    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.1728.BPG0025herzbuiteng-VAST"
+    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.17280000BPB1021Smagtenb-"
    }
   ],
   "bevoegdGezagUniform": "gemeente Bladel",
@@ -77426,8 +77508,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "amesco-generic-environmental-impact-study-on-co2-storage",
@@ -77628,7 +77710,15 @@ export const trajecten = [
     "link": "https://pas.commissiemer.nl/files/nl/3517/notitie-nrd-onderzoeksagenda.pdf"
    }
   ],
-  "onderliggendeRegelingen": [],
+  "onderliggendeRegelingen": [
+   {
+    "opschrift": "Omgevingsvisie 'Overijssel voor en met elkaar!'",
+    "documenttype": "Omgevingsvisie",
+    "methode": "bronhouder+documenttype",
+    "zekerheid": 0.9,
+    "link": "https://identifier.overheid.nl/akn/nl/act/pv23/2025/omgevingsvisie"
+   }
+  ],
   "bevoegdGezagUniform": "Provincie Overijssel",
   "bronhouderCode": "pv23"
  },
@@ -79415,8 +79505,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "omgevingsvisie-gemeente-s-hertogenbosch",
@@ -80573,7 +80663,15 @@ export const trajecten = [
     "link": "https://pas.commissiemer.nl/files/nl/3748/011587-3748-bijlage-1-gebiedsbiografie.pdf"
    }
   ],
-  "onderliggendeRegelingen": [],
+  "onderliggendeRegelingen": [
+   {
+    "opschrift": "Omgevingsvisie Den Helder \"Koers op een sterke thuishaven\"",
+    "documenttype": "Omgevingsvisie",
+    "methode": "bronhouder+documenttype",
+    "zekerheid": 0.9,
+    "link": "https://identifier.overheid.nl/akn/nl/act/gm0400/2026/Regeling37e1de63b3e245b189c5bab5fd8db140"
+   }
+  ],
   "bevoegdGezagUniform": "gemeente Den Helder",
   "bronhouderCode": "gm0400"
  },
@@ -80906,11 +81004,11 @@ export const trajecten = [
   ],
   "onderliggendeRegelingen": [
    {
-    "opschrift": "Correctieve herziening Toverland, Sevenum",
+    "opschrift": "Toverland",
     "documenttype": "bestemmingsplan",
     "methode": "wro-naam",
     "zekerheid": 1.0,
-    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.1507.KBHERZTOVERLAND-BPV1"
+    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.1507.BPToverland2023-BPV1"
    }
   ],
   "bevoegdGezagUniform": "gemeente Horst aan de Maas",
@@ -80984,8 +81082,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "project-beccus-rwe-generation-nl-b-v-te-geertruidenberg",
@@ -81807,8 +81905,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "overnachtingshaven-lobith-2",
@@ -81995,8 +82093,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "bestemmingsplannen-delft-zuidoost",
@@ -82433,8 +82531,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "omgevingsplan-woningbouwlocatie-amsteleind-gemeente-oss",
@@ -82982,8 +83080,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "aanleg-aardgastransportleiding-norg-groningen-norgron-voor-de-capaciteitshandhaving-aardgasproductie-groningen",
@@ -83124,8 +83222,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "a2-leenderheide-valkenswaard",
@@ -83407,11 +83505,11 @@ export const trajecten = [
   ],
   "onderliggendeRegelingen": [
    {
-    "opschrift": "Buitengebied Boxtel, Nergena ong. 2014",
+    "opschrift": "Wijzigingsplan Buitengebied 2006, Venrodeweg 4",
     "documenttype": "bestemmingsplan",
     "methode": "wro-naam",
     "zekerheid": 1.0,
-    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0757.BP01nergenaong2014-ONH1"
+    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.07570000WZ01Venrodeweg4-"
    }
   ],
   "bevoegdGezagUniform": "gemeente Boxtel",
@@ -83560,11 +83658,11 @@ export const trajecten = [
   ],
   "onderliggendeRegelingen": [
    {
-    "opschrift": "Bestemmingsplan Buitengebied, Leidijk 18 Donkerbroek",
+    "opschrift": "Bestemmingsplan Buitengebied 2006",
     "documenttype": "bestemmingsplan",
     "methode": "wro-naam",
     "zekerheid": 1.0,
-    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0085.BpLeidijk18-VG01"
+    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.00850000WVBPBuiten2006-"
    }
   ],
   "bevoegdGezagUniform": "gemeente Ooststellingwerf",
@@ -83978,8 +84076,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "windpark-de-drentse-monden-en-oostermoer",
@@ -84588,8 +84686,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "landbouwontwikkelingsgebied-log-egchelse-heide",
@@ -91132,11 +91230,11 @@ export const trajecten = [
   ],
   "onderliggendeRegelingen": [
    {
-    "opschrift": "Buitengebied Venray 2010",
+    "opschrift": "Partiële herziening bestemmingsplan 'Buitengebied' - artikel 30 WRO/actualisering",
     "documenttype": "bestemmingsplan",
     "methode": "wro-naam",
     "zekerheid": 1.0,
-    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0984.BP09001-va02"
+    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.09840000BP20070001-"
    }
   ],
   "bevoegdGezagUniform": "gemeente Venray",
@@ -91348,11 +91446,11 @@ export const trajecten = [
   ],
   "onderliggendeRegelingen": [
    {
-    "opschrift": "Partiële herziening 2020, 1e ronde, Agrarisch Buitengebied en Natuurgebied Veluwe gemeente Ede",
+    "opschrift": "TAM-omgevingsplan Hoofdstuk 22r Partiële herziening 2025, 2e ronde, Agrarisch Buitengebied en Natuurgebied Veluwe gemeente Ede",
     "documenttype": "bestemmingsplan",
     "methode": "wro-naam",
     "zekerheid": 1.0,
-    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0228.BP2020AGBG0001-0301"
+    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0228.TO2025AGBG0006-0301"
    }
   ],
   "bevoegdGezagUniform": "gemeente Ede",
@@ -94464,8 +94562,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "technopolis-business-campus-delft",
@@ -95216,8 +95314,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "realisatie-spits-en-plusstroken-a1-watergraafsmeer-knooppunt-diemen",
@@ -100277,8 +100375,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "stadion-oostpoort-te-haarlem",
@@ -100404,8 +100502,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "offshore-windpark-ijmuiden",
@@ -100483,8 +100581,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "rijksweg-a4-delft-schiedam-midden-delfland",
@@ -101646,8 +101744,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "bijstoken-van-biomassa-afvalstoffen-in-kolengestookte-eenheid-12-borssele",
@@ -103513,8 +103611,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "ontwikkeling-gasveld-te-gasselternijveen",
@@ -104708,11 +104806,11 @@ export const trajecten = [
   ],
   "onderliggendeRegelingen": [
    {
-    "opschrift": "Buitengebied, Ottershagenweg 2 en 2A Oud Ootmarsum",
+    "opschrift": "bestemmingsplanherziening Denekamp Buitengebied",
     "documenttype": "bestemmingsplan",
     "methode": "wro-naam",
     "zekerheid": 1.0,
-    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.1774.BUIBPOTTERSHAGEN2-VG01"
+    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.17740000BPBUIDEN-"
    }
   ],
   "bevoegdGezagUniform": "gemeente Dinkelland",
@@ -105097,11 +105195,11 @@ export const trajecten = [
   ],
   "onderliggendeRegelingen": [
    {
-    "opschrift": "Buitengebied, veegplan 2018",
+    "opschrift": "Buitengebied 1986",
     "documenttype": "bestemmingsplan",
     "methode": "wro-naam",
     "zekerheid": 1.0,
-    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0823.BPBGveegplan2018-VAST"
+    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.08230000BPBG1986-"
    }
   ],
   "bevoegdGezagUniform": "gemeente Oirschot",
@@ -105539,11 +105637,11 @@ export const trajecten = [
   ],
   "onderliggendeRegelingen": [
    {
-    "opschrift": "Landelijk gebied, Kleiweg 27 te Marknesse",
+    "opschrift": "Landelijk gebied, Paardenweg 1 te Kraggenburg",
     "documenttype": "bestemmingsplan",
     "methode": "wro-naam",
     "zekerheid": 0.5,
-    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0171.BP00660-VS01"
+    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0171.BP00721-VS01"
    }
   ],
   "bevoegdGezagUniform": "gemeente Noordoostpolder",
@@ -106091,11 +106189,11 @@ export const trajecten = [
   ],
   "onderliggendeRegelingen": [
    {
-    "opschrift": "Buitengebied 2019",
+    "opschrift": "Buitengebied 2023",
     "documenttype": "bestemmingsplan",
     "methode": "wro-naam",
     "zekerheid": 1.0,
-    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0302.BP01167-vg02"
+    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0302.BP01207-vg04"
    }
   ],
   "bevoegdGezagUniform": "gemeente Nunspeet",
@@ -106864,11 +106962,11 @@ export const trajecten = [
   ],
   "onderliggendeRegelingen": [
    {
-    "opschrift": "Bestemmingsplan Buitengebied Reparatieplan 2013",
+    "opschrift": "Buitengebied Smilde - agrarische gronden",
     "documenttype": "bestemmingsplan",
     "methode": "wro-naam",
     "zekerheid": 1.0,
-    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.1701.509PHZrepaplan2013-0002"
+    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.17010000BP000000000594-"
    }
   ],
   "bevoegdGezagUniform": "gemeente Westerveld",
@@ -107294,11 +107392,11 @@ export const trajecten = [
   ],
   "onderliggendeRegelingen": [
    {
-    "opschrift": "Buitengebied, dijkversterking Wolferen-Sprok",
+    "opschrift": "TAM-omgevingsplan Buitengebied, Eimerensestraat 5, Elst",
     "documenttype": "bestemmingsplan",
     "methode": "wro-naam",
     "zekerheid": 1.0,
-    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.1734.0333BUITWolfssprok-VSG1"
+    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.1734.0412BUITEimren5-VSG1"
    }
   ],
   "bevoegdGezagUniform": "gemeente Overbetuwe",
@@ -107587,7 +107685,15 @@ export const trajecten = [
     "link": "https://pas.commissiemer.nl/files/nl/3732/a3732ts.pdf"
    }
   ],
-  "onderliggendeRegelingen": [],
+  "onderliggendeRegelingen": [
+   {
+    "opschrift": "Omgevingsvisie gemeente Edam-Volendam",
+    "documenttype": "Omgevingsvisie",
+    "methode": "bronhouder+documenttype",
+    "zekerheid": 0.9,
+    "link": "https://identifier.overheid.nl/akn/nl/act/gm0385/2026/omgevingsvisie"
+   }
+  ],
   "bevoegdGezagUniform": "gemeente Edam-Volendam",
   "bronhouderCode": "gm0385"
  },
@@ -108120,11 +108226,11 @@ export const trajecten = [
   ],
   "onderliggendeRegelingen": [
    {
-    "opschrift": "Buitengebied Hof van Twente",
+    "opschrift": "Buitengebied Hof van Twente, herziening Winterkamperweg 30 Markelo",
     "documenttype": "bestemmingsplan",
     "methode": "wro-naam",
     "zekerheid": 1.0,
-    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.1735.HVTBuitengebied-VS50"
+    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.1735.BGxWintkmpwg30-VS10"
    }
   ],
   "bevoegdGezagUniform": "gemeente Hof van Twente",
@@ -108419,8 +108525,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "verbreding-n302-ganzenweg-te-zeewolde",
@@ -108858,8 +108964,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "dijkteruglegging-lent",
@@ -110519,8 +110625,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "structuurvisie-maasdriel",
@@ -111937,11 +112043,11 @@ export const trajecten = [
   ],
   "onderliggendeRegelingen": [
    {
-    "opschrift": "Buitengebied herziening 2014",
+    "opschrift": "Buitengebied 1998",
     "documenttype": "bestemmingsplan",
     "methode": "wro-naam",
     "zekerheid": 0.5,
-    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0296.BGBHerziening2014-DF01"
+    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.02960000Buitengebied98-"
    }
   ],
   "bevoegdGezagUniform": "gemeente Wijchen",
@@ -112143,11 +112249,11 @@ export const trajecten = [
   ],
   "onderliggendeRegelingen": [
    {
-    "opschrift": "Wenum Wiesel en buitengebied herstelplan",
+    "opschrift": "Buitengebied Agrarische Enclave",
     "documenttype": "bestemmingsplan",
     "methode": "wro-naam",
     "zekerheid": 0.5,
-    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0200.bp1324-vas1"
+    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.02000000800301-"
    }
   ],
   "bevoegdGezagUniform": "gemeente Apeldoorn",
@@ -112375,11 +112481,11 @@ export const trajecten = [
   ],
   "onderliggendeRegelingen": [
    {
-    "opschrift": "Derde herziening bestemmingsplan Buitengebied Zundert",
+    "opschrift": "Paraplubestemmingsplan horecabestemming buitengebied",
     "documenttype": "bestemmingsplan",
     "methode": "wro-naam",
     "zekerheid": 1.0,
-    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0879.DHBPBuitengebied-VS01"
+    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0879.BPhorecabestemming-VS02"
    }
   ],
   "bevoegdGezagUniform": "gemeente Zundert",
@@ -112538,11 +112644,11 @@ export const trajecten = [
   ],
   "onderliggendeRegelingen": [
    {
-    "opschrift": "Partiële herziening Buitengebied, verzamelplan 2020",
+    "opschrift": "TAM-omgevingsplan , Hoofdstuk 22e, Buitengebied, Haweg ong. en Wiggersweg 1",
     "documenttype": "bestemmingsplan",
     "methode": "wro-naam",
     "zekerheid": 1.0,
-    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0168.bp008vp20-0401"
+    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0168.TAM22E-0401"
    }
   ],
   "bevoegdGezagUniform": "gemeente Losser",
@@ -112616,8 +112722,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "structuurvisie-harderwijk-2031",
@@ -113079,8 +113185,8 @@ export const trajecten = [
     "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0344.BPRIJNENBURGUTRECH-VA01"
    }
   ],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "ontgronding-in-het-kader-van-gebiedsontwikkeling-poelkampen-in-de-gemeente-borger-odoorn",
@@ -116069,11 +116175,11 @@ export const trajecten = [
   ],
   "onderliggendeRegelingen": [
    {
-    "opschrift": "Buitengebied, Fietspad Manderveen - Tubbergen",
+    "opschrift": "bestemmingsplan Tubbergen Buitengebied 2006",
     "documenttype": "bestemmingsplan",
     "methode": "wro-naam",
     "zekerheid": 1.0,
-    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0183.BUIBFIETSPADMT-VG01"
+    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.01830000BPBUI2006-"
    }
   ],
   "bevoegdGezagUniform": "gemeente Tubbergen",
@@ -116202,11 +116308,11 @@ export const trajecten = [
   ],
   "onderliggendeRegelingen": [
    {
-    "opschrift": "Buitengebied Tynaarlo, partiële herziening",
+    "opschrift": "Buitengebied Eelde, herziening Hoog Hullen",
     "documenttype": "bestemmingsplan",
     "methode": "wro-naam",
     "zekerheid": 1.0,
-    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.1730.BPBuitengebiedPH-0401"
+    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.17300000BPBgHghullenAP-"
    }
   ],
   "bevoegdGezagUniform": "gemeente Tynaarlo",
@@ -116608,8 +116714,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "n331-zwartsluis-vollenhove",
@@ -116955,11 +117061,11 @@ export const trajecten = [
   ],
   "onderliggendeRegelingen": [
    {
-    "opschrift": "Buitengebied, eerste herziening",
+    "opschrift": "Buitengebied 1996, herziening landgoed De Fliert",
     "documenttype": "bestemmingsplan",
     "methode": "wro-naam",
     "zekerheid": 1.0,
-    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0285.20184-VS00"
+    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.0285000020114-"
    }
   ],
   "bevoegdGezagUniform": "gemeente Voorst",
@@ -116990,8 +117096,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "bestemmingsplan-haven-wageningen",
@@ -117322,11 +117428,11 @@ export const trajecten = [
   ],
   "onderliggendeRegelingen": [
    {
-    "opschrift": "Buitengebied Lingewaard eerste herziening",
+    "opschrift": "TAM-omgevingsplan Buitengebied, Dikelsestraat 7, Bemmel",
     "documenttype": "bestemmingsplan",
     "methode": "wro-naam",
     "zekerheid": 1.0,
-    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.1705.168-VG02"
+    "link": "https://www.ruimtelijkeplannen.nl/?planidn=NL.IMRO.1705.340-VG01"
    }
   ],
   "bevoegdGezagUniform": "gemeente Lingewaard",
@@ -117992,8 +118098,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "groengasproductie-uit-aardappelreststromen-aviko-rixona-provincie-limburg",
@@ -118183,8 +118289,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "warmteprogramma-breda",
@@ -119125,8 +119231,8 @@ export const trajecten = [
    }
   ],
   "onderliggendeRegelingen": [],
-  "bevoegdGezagUniform": "Provincie Utrecht",
-  "bronhouderCode": "pv26"
+  "bevoegdGezagUniform": "gemeente Utrecht",
+  "bronhouderCode": "gm0344"
  },
  {
   "id": "campusontwikkeling-erasmus-mc-rotterdam",
@@ -119309,6 +119415,72 @@ export const trajecten = [
   ],
   "onderliggendeRegelingen": [],
   "bevoegdGezagUniform": "De minister van Klimaat en Groene Groei, De minister van Volkshuisvesting en Ruimtelijke Ordening",
+  "bronhouderCode": null
+ },
+ {
+  "id": "programma-verbindingen-aanlanding-wind-op-zee-2031-2040",
+  "titel": "Programma Verbindingen Aanlanding Wind op Zee 2031 - 2040",
+  "bevoegdGezag": "Staatssecretaris van Klimaat en Groene Groei belast met de BG-taak door de minister",
+  "initiatiefnemer": "Staatssecretaris van Klimaat en Groene Groei",
+  "instrument": "programma",
+  "provincie": "Utrecht",
+  "coord": [
+   52.1417,
+   5.1743
+  ],
+  "events": [],
+  "documenten": [
+   {
+    "soort": "startnotitie",
+    "titel": "startnotitie — a3818rd",
+    "link": "https://pas.commissiemer.nl/files/nl/3818/a3818rd.pdf"
+   }
+  ],
+  "onderliggendeRegelingen": [],
+  "bevoegdGezagUniform": "Staatssecretaris van Klimaat en Groene Groei belast met de BG-taak door de minister",
+  "bronhouderCode": null
+ },
+ {
+  "id": "programma-verbindingen-aanlanding-wind-op-zee",
+  "titel": "Programma Verbindingen Aanlanding Wind op Zee",
+  "bevoegdGezag": "Staatssecretaris van Klimaat en Groene Groei belast met de BG-taak door de minister",
+  "initiatiefnemer": "Staatssecretaris van Klimaat en Groene Groei",
+  "instrument": "programma",
+  "provincie": "Utrecht",
+  "coord": [
+   52.1417,
+   5.1743
+  ],
+  "events": [],
+  "documenten": [
+   {
+    "soort": "MER",
+    "titel": "MER — hoofdrapport-iea-vawoz-ontwerpprogramma",
+    "link": "https://pas.commissiemer.nl/files/nl/3818/hoofdrapport-iea-vawoz-ontwerpprogramma.pdf"
+   },
+   {
+    "soort": "startnotitie",
+    "titel": "startnotitie — a3818rd",
+    "link": "https://pas.commissiemer.nl/files/nl/3818/a3818rd.pdf"
+   },
+   {
+    "soort": "toetsingsadvies",
+    "titel": "toetsingsadvies — a3818ts",
+    "link": "https://pas.commissiemer.nl/files/nl/3818/a3818ts.pdf"
+   },
+   {
+    "soort": "MER-bijlage",
+    "titel": "MER-bijlage — bijlage-d-deelrapport-omgeving-iea-vawoz-ontwerpprogramma",
+    "link": "https://pas.commissiemer.nl/files/nl/3818/bijlage-d-deelrapport-omgeving-iea-vawoz-ontwerpprogramma.pdf"
+   },
+   {
+    "soort": "MER-bijlage",
+    "titel": "MER-bijlage — bijlage-a-alternatievendocument-iea-vawoz-ontwerpprogramma",
+    "link": "https://pas.commissiemer.nl/files/nl/3818/bijlage-a-alternatievendocument-iea-vawoz-ontwerpprogramma.pdf"
+   }
+  ],
+  "onderliggendeRegelingen": [],
+  "bevoegdGezagUniform": "Staatssecretaris van Klimaat en Groene Groei belast met de BG-taak door de minister",
   "bronhouderCode": null
  }
 ];
