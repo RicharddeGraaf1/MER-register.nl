@@ -107,6 +107,22 @@
             <div style="height:1px;background:#EAEAE1"></div>
 
             <div>
+              <div style="font-size:12.5px;font-weight:700;color:#14231C;margin-bottom:4px">Soort MER</div>
+              <div style="font-size:11.5px;color:#8A9791;line-height:1.45;margin-bottom:8px">Alleen ingedeeld waar een bron het aantoonbaar zegt.</div>
+              <div style="display:flex;flex-direction:column;gap:2px">
+                <sc-for list="{{ soortOptions }}" as="opt" hint-placeholder-count="4">
+                  <label style="display:flex;align-items:center;gap:9px;font-size:13px;color:#3A473F;padding:4px 2px;cursor:pointer">
+                    <input type="checkbox" checked="{{ opt.checked }}" onChange="{{ opt.toggle }}"/>
+                    <span style="flex:1">{{ opt.label }}</span>
+                    <span style="font-size:11px;color:#A9B2AC;font-variant-numeric:tabular-nums">{{ opt.count }}</span>
+                  </label>
+                </sc-for>
+              </div>
+            </div>
+
+            <div style="height:1px;background:#EAEAE1"></div>
+
+            <div>
               <div style="font-size:12.5px;font-weight:700;color:#14231C;margin-bottom:8px">Instrument</div>
               <div style="display:flex;flex-direction:column;gap:2px">
                 <sc-for list="{{ instrOptions }}" as="opt" hint-placeholder-count="6">
@@ -218,6 +234,9 @@
                   <div style="display:flex;align-items:flex-start;gap:14px">
                     <div style="flex:1;min-width:0">
                       <div style="display:flex;align-items:center;gap:9px;margin-bottom:5px;flex-wrap:wrap">
+                        <sc-if value="{{ t.soortBekend }}" hint-placeholder-val="{{ false }}">
+                          <span style="{{ t.soortStyle }}" title="{{ t.soortTitle }}">{{ t.soortLabel }}</span>
+                        </sc-if>
                         <span style="font-size:11px;font-weight:600;color:#0F4A37;background:#EEF3F0;border-radius:6px;padding:2px 8px">{{ t.instrument }}</span>
                         <span style="font-size:12px;color:#8A9791">{{ t.provincie }}</span>
                       </div>
@@ -316,6 +335,19 @@
         </div>
       </div>
 
+      <div style="background:#fff;border:1px solid #E7E7DF;border-radius:16px;padding:20px 22px;grid-column:1/-1">
+        <h3 style="margin:0 0 6px;font-size:14.5px;font-weight:700;color:#14231C">Per soort MER</h3>
+        <div style="font-size:12.5px;color:#5C7A6C;line-height:1.5;margin-bottom:16px">{{ soortDekking }}</div>
+        <div style="display:flex;flex-direction:column;gap:11px">
+          <sc-for list="{{ perSoort }}" as="r" hint-placeholder-count="4">
+            <div>
+              <div style="display:flex;justify-content:space-between;font-size:12.5px;color:#3A473F;margin-bottom:4px"><span>{{ r.label }}</span><span style="color:#8A9791;font-variant-numeric:tabular-nums">{{ r.count }}</span></div>
+              <div style="height:9px;background:#EFF1ED;border-radius:20px;overflow:hidden"><div style="height:100%;width:{{ r.pctWidth }};background:{{ r.kleur }};border-radius:20px;min-width:3px"></div></div>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+
       <div style="background:#fff;border:1px solid #E7E7DF;border-radius:16px;padding:20px 22px">
         <h3 style="margin:0 0 16px;font-size:14.5px;font-weight:700;color:#14231C">Per instrument</h3>
         <div style="display:flex;flex-direction:column;gap:11px">
@@ -353,6 +385,9 @@
         <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:16px">
           <div style="min-width:0">
             <div style="display:flex;align-items:center;gap:8px;margin-bottom:8px;flex-wrap:wrap">
+              <sc-if value="{{ selected.soortBekend }}" hint-placeholder-val="{{ false }}">
+                <span style="font-size:11px;font-weight:700;color:#0F4A37;background:#fff;border-radius:6px;padding:2px 8px">{{ selected.soortLabel }}</span>
+              </sc-if>
               <span style="font-size:11px;font-weight:600;color:#0F4A37;background:#BFE0CF;border-radius:6px;padding:2px 8px">{{ selected.instrument }}</span>
               <span style="font-size:12px;color:#AECDBD">{{ selected.provincie }}</span>
             </div>
@@ -409,6 +444,26 @@
           <div style="display:flex;align-items:flex-start;gap:9px;font-size:13px;color:#8A6A38;background:#FBF4E9;border:1px solid #EAD9BD;border-radius:12px;padding:12px 14px;margin-bottom:26px;line-height:1.5">
             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" style="flex:none;margin-top:1px"><circle cx="8" cy="8" r="7" stroke="#B57A2D" stroke-width="1.4"/><path d="M8 4.6v4M8 11v.1" stroke="#B57A2D" stroke-width="1.5" stroke-linecap="round"/></svg>
             <span><strong style="font-weight:600">{{ selected.gapText }}</strong> Dat betekent niet dat ze niet hebben plaatsgevonden — alleen dat ze (nog) niet als openbare bron in dit register zijn opgenomen.</span>
+          </div>
+        </sc-if>
+
+        <!-- SOORT MER -->
+        <h3 style="margin:26px 0 12px;font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:#8A9791;font-weight:700">Soort MER</h3>
+        <sc-if value="{{ selected.soortBekend }}" hint-placeholder-val="{{ true }}">
+          <div style="background:#fff;border:1px solid #E7E7DF;border-radius:14px;padding:15px 16px">
+            <div style="display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-bottom:9px">
+              <span style="font-size:14.5px;font-weight:700;color:#14231C">{{ selected.soortLabel }}</span>
+              <span style="{{ selected.soortZekerStyle }}">{{ selected.soortZekerLabel }}</span>
+            </div>
+            <div style="font-size:12.5px;color:#5C7A6C;line-height:1.5;margin-bottom:8px">Vastgesteld op: {{ selected.soortMethode }}</div>
+            <sc-if value="{{ selected.soortHeeftBewijs }}" hint-placeholder-val="{{ true }}">
+              <div style="font-size:13px;color:#3A473F;line-height:1.5;background:#FAFAF7;border-left:3px solid #BFE0CF;border-radius:0 8px 8px 0;padding:8px 11px;overflow-wrap:anywhere">{{ selected.soortBewijs }}</div>
+            </sc-if>
+          </div>
+        </sc-if>
+        <sc-if value="{{ selected.soortOnbekend }}" hint-placeholder-val="{{ false }}">
+          <div style="font-size:13px;color:#5C6B63;background:#fff;border:1px dashed #DDE0D8;border-radius:14px;padding:13px 15px;line-height:1.5">
+            <strong style="font-weight:600;color:#4B5A52">Niet vastgesteld.</strong> Geen bron in dit register zegt aantoonbaar of dit een plan-MER of een project-MER is. Dat betekent niet dat er geen MER is.
           </div>
         </sc-if>
 
@@ -486,12 +541,14 @@
 <script type="text/x-dc" data-dc-script>
 class Component extends DCLogic {
   state = {
-    loaded:false, data:[], q:'', qDraft:'', bg:[], bgSearch:'', instr:[], etype:[], provs:[],
+    loaded:false, data:[], q:'', qDraft:'', bg:[], bgSearch:'', soort:[], instr:[], etype:[], provs:[],
     alleenMER:false, jaarMin:2016, jaarMax:2025, view:'lijst', screen:'register',
     page:1, sort:'nieuw', selectedId:null, filtersOpen:false, narrow:false,
   };
   MONTHS = ['jan','feb','mrt','apr','mei','jun','jul','aug','sep','okt','nov','dec'];
   JAAR_LO = 2016; JAAR_HI = 2025; PAGESIZE = 8;
+  SOORT = ['plan','project','plan+project','onbekend'];
+  SOORT_LBL = {'plan':'Plan-MER','project':'Project-MER','plan+project':'Plan- én project-MER','onbekend':'Soort niet vastgesteld'};
   INSTR = ['projectbesluit','omgevingsplan','omgevingsvergunning','bestemmingsplan','omgevingsvisie','programma'];
   ETYPE = ['voornemen/NRD','mer-beoordeling','mer-beoordeling: geen MER nodig','terinzage MER','vaststelling met MER'];
   PROV = ['Groningen','Fryslân','Drenthe','Overijssel','Flevoland','Gelderland','Utrecht','Noord-Holland','Zuid-Holland','Zeeland','Noord-Brabant','Limburg'];
@@ -601,6 +658,7 @@ class Component extends DCLogic {
     const last=this.latest(t);
     const years=[...new Set(t.events.map(e=>+e.datum.slice(0,4)))].sort();
     return {...t, phases, soorten, hasMER:soorten.includes('MER'), last, years, firstYear:years[0]||null,
+      soort: t.soort || 'onbekend',
       bgU: t.bevoegdGezagUniform || t.bevoegdGezag};
   }
   toggle(key,val){
@@ -631,6 +689,7 @@ class Component extends DCLogic {
     let filt=all.filter(t=>{
       if(q){ const hay=(t.titel+' '+t.bgU+' '+t.bevoegdGezag+' '+t.initiatiefnemer+' '+t.provincie).toLowerCase(); if(!hay.includes(q)) return false; }
       if(S.bg.length && !S.bg.includes(t.bgU)) return false;
+      if(S.soort.length && !S.soort.includes(t.soort)) return false;
       if(S.instr.length && !S.instr.includes(t.instrument)) return false;
       if(S.etype.length && !t.events.some(e=>S.etype.includes(e.type))) return false;
       if(S.provs.length && !S.provs.includes(t.provincie)) return false;
@@ -653,8 +712,14 @@ class Component extends DCLogic {
       ? 'font-size:11px;font-weight:700;color:#fff;background:#0F4A37;border-radius:6px;padding:2px 8px'
       : 'font-size:11px;color:#5C7A6C;background:#EEF3F0;border:1px solid #DCE6E0;border-radius:6px;padding:2px 8px';
 
+    const soortStyle=(s)=>'font-size:11px;font-weight:700;border-radius:6px;padding:2px 8px;'+(
+      s==='plan' ? 'color:#fff;background:#2E5E7D'
+      : s==='project' ? 'color:#fff;background:#8A5A2B'
+      : 'color:#fff;background:#5B4E7D');
     const results=slice.map(t=>({
       titel:t.titel, bg:t.bgU, instrument:t.instrument, provincie:t.provincie,
+      soortBekend: t.soort!=='onbekend', soortLabel:this.SOORT_LBL[t.soort], soortStyle:soortStyle(t.soort),
+      soortTitle: (t.soortMethode||[]).length ? 'Vastgesteld op: '+t.soortMethode.join('; ') : '',
       latestLabel: t.last ? this.stepLabel(t.last.type)+' · '+this.fmtDate(t.last.datum) : 'Geen processtap bekend',
       phaseDots: t.phases.map(p=>({dotStyle:this.dotStyle(p)})),
       docTags: t.soorten.map(s=>({label:DOCLBL[s]||s, style:tagStyle(s==='MER')})),
@@ -674,6 +739,7 @@ class Component extends DCLogic {
     const bgOptions=bgList.filter(b=>b.toLowerCase().includes(S.bgSearch.toLowerCase()))
       .map(b=>({label:b, count:all.filter(t=>t.bgU===b).length, checked:S.bg.includes(b), toggle:()=>this.toggle('bg',b)}))
       .sort((a,b)=>b.count-a.count);
+    const soortOptions=this.SOORT.map(v=>({label:this.SOORT_LBL[v], count:all.filter(t=>t.soort===v).length, checked:S.soort.includes(v), toggle:()=>this.toggle('soort',v)}));
     const instrOptions=this.INSTR.map(v=>({label:v, count:all.filter(t=>t.instrument===v).length, checked:S.instr.includes(v), toggle:()=>this.toggle('instr',v)}));
     const etypeOptions=this.ETYPE.map(v=>({label:this.stepLabel(v), count:all.filter(t=>t.events.some(e=>e.type===v)).length, checked:S.etype.includes(v), toggle:()=>this.toggle('etype',v)}));
     const provOptions=this.PROV.map(v=>({label:v, count:all.filter(t=>t.provincie===v).length, checked:S.provs.includes(v), toggle:()=>this.toggle('provs',v)})).filter(o=>o.count>0);
@@ -681,6 +747,7 @@ class Component extends DCLogic {
     // chips
     const chips=[];
     S.bg.forEach(v=>chips.push({label:v, remove:()=>this.toggle('bg',v)}));
+    S.soort.forEach(v=>chips.push({label:this.SOORT_LBL[v], remove:()=>this.toggle('soort',v)}));
     S.instr.forEach(v=>chips.push({label:v, remove:()=>this.toggle('instr',v)}));
     S.etype.forEach(v=>chips.push({label:this.stepLabel(v), remove:()=>this.toggle('etype',v)}));
     S.provs.forEach(v=>chips.push({label:v, remove:()=>this.toggle('provs',v)}));
@@ -711,7 +778,14 @@ class Component extends DCLogic {
           zekerStyle: 'font-size:11px;font-weight:600;border-radius:6px;padding:2px 8px;white-space:nowrap;'+(
             z>=0.9?'background:#EEF3F0;color:#0F4A37':z>=0.7?'background:#FBF4E9;color:#8A6A38':'background:#F2F2EC;color:#7A867E')};
       });
+      const sz=selT.soortZekerheid||0;
       selected={
+        soortBekend: selT.soort!=='onbekend', soortOnbekend: selT.soort==='onbekend',
+        soortLabel:this.SOORT_LBL[selT.soort], soortMethode:(selT.soortMethode||[]).join('; '),
+        soortBewijs:selT.soortBewijs||'', soortHeeftBewijs:!!selT.soortBewijs,
+        soortZekerLabel: sz>=0.85?'sterk bewijs':sz>=0.7?'redelijk bewijs':'zwak bewijs',
+        soortZekerStyle: 'font-size:11px;font-weight:600;border-radius:6px;padding:2px 8px;white-space:nowrap;'+(
+          sz>=0.85?'background:#EEF3F0;color:#0F4A37':sz>=0.7?'background:#FBF4E9;color:#8A6A38':'background:#F2F2EC;color:#7A867E'),
         titel:selT.titel, bg:selT.bgU, initiatiefnemer:selT.initiatiefnemer,
         instrument:selT.instrument, provincie:selT.provincie, phases:selT.phases,
         hasGaps:gaps>0, gapText:gaps+' van 4 processtappen '+(gaps===1?'is':'zijn')+' niet terug te vinden in openbare bronnen.',
@@ -747,6 +821,13 @@ class Component extends DCLogic {
     const maxI=Math.max(1,...iCounts.map(x=>x.count));
     const perInstrument=iCounts.map(x=>({...x, pctWidth:(x.count/maxI*100).toFixed(1)+'%'}));
 
+    const SKLEUR={'plan':'#2E5E7D','project':'#8A5A2B','plan+project':'#5B4E7D','onbekend':'#C4CBC4'};
+    const sCounts=this.SOORT.map(v=>({label:this.SOORT_LBL[v], count:all.filter(t=>t.soort===v).length, kleur:SKLEUR[v]}));
+    const maxS=Math.max(1,...sCounts.map(x=>x.count));
+    const perSoort=sCounts.map(x=>({...x, pctWidth:(x.count/maxS*100).toFixed(1)+'%'}));
+    const nBekend=all.filter(t=>t.soort!=='onbekend').length;
+    const soortDekking='Bij '+nBekend.toLocaleString('nl-NL')+' van de '+all.length.toLocaleString('nl-NL')+' trajecten ('+(all.length?Math.round(nBekend/all.length*100):0)+'%) zegt een bron aantoonbaar of het om een plan-MER of een project-MER gaat: de naam van de MER-PDF, de tekst van het gekoppelde plan of een bekendmaking. De rest is niet vastgesteld; daar wordt niet geraden.';
+
     const pCounts=provOptions.map(o=>({label:o.label, count:o.count})).sort((a,b)=>b.count-a.count);
     const maxP=Math.max(1,...pCounts.map(x=>x.count));
     const perProvincie=pCounts.map(x=>({...x, pctWidth:(x.count/maxP*100).toFixed(1)+'%'}));
@@ -773,13 +854,13 @@ class Component extends DCLogic {
         : {flex:'0 0 288px', position:'sticky', top:'92px', maxHeight:'calc(100vh - 108px)', overflowY:'auto', paddingRight:'4px'},
 
       bgSearch:S.bgSearch, onBgSearch:(e)=>this.setState({bgSearch:e.target.value}),
-      bgOptions, instrOptions, etypeOptions, provOptions,
+      bgOptions, soortOptions, instrOptions, etypeOptions, provOptions,
       alleenMER:S.alleenMER, toggleAlleenMER:()=>this.setState(s=>({alleenMER:!s.alleenMER,page:1})),
       jaarLo:this.JAAR_LO, jaarHi:this.JAAR_HI, jaarMin:S.jaarMin, jaarMax:S.jaarMax,
       onJaarMin:(e)=>this.setState(s=>({jaarMin:Math.min(+e.target.value,s.jaarMax),page:1})),
       onJaarMax:(e)=>this.setState(s=>({jaarMax:Math.max(+e.target.value,s.jaarMin),page:1})),
       chips, hasChips:chips.length>0,
-      clearAll:(e)=>{e&&e.preventDefault&&e.preventDefault(); this.setState({q:'',qDraft:'',bg:[],bgSearch:'',instr:[],etype:[],provs:[],alleenMER:false,jaarMin:this.JAAR_LO,jaarMax:this.JAAR_HI,page:1});},
+      clearAll:(e)=>{e&&e.preventDefault&&e.preventDefault(); this.setState({q:'',qDraft:'',bg:[],bgSearch:'',soort:[],instr:[],etype:[],provs:[],alleenMER:false,jaarMin:this.JAAR_LO,jaarMax:this.JAAR_HI,page:1});},
 
       resultCount:total, results, noResults: S.loaded && total===0,
       sort:S.sort, onSort:(e)=>this.setState({sort:e.target.value}),
@@ -792,7 +873,7 @@ class Component extends DCLogic {
 
       hasSelected: !!selected, selected: selected||{}, closeDrawer:()=>this.setState({selectedId:null}),
 
-      kpis, ontsluiting, perJaar, perInstrument, perProvincie,
+      kpis, ontsluiting, perJaar, perSoort, soortDekking, perInstrument, perProvincie,
     };
   }
 }
