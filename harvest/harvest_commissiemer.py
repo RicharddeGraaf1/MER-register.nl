@@ -15,7 +15,9 @@ import time
 import urllib.request
 from pathlib import Path
 
-UA = {"User-Agent": "mer-register-poc/0.1 (contact: richard.de.graaf@conteo-consulting.nl)"}
+from lib import user_agent  # noqa: E402
+
+UA = user_agent("mer-register-poc/0.1")
 SITEMAPS = [f"https://www.commissiemer.nl/advice-sitemap{i}.xml" for i in ("", 2, 3, 4)]
 
 # suffix in pas.commissiemer.nl-bestandsnaam -> documentsoort

@@ -8,14 +8,43 @@ adaptieve throttling, en SQLite-helpers.
 - na MAX_STRIKES opeenvolgende 429/503's: stop met een RateLimited-exception,
   zodat de aanroeper netjes kan afbreken (de harvest is resumable).
 """
+import os
 import sqlite3
 import time
 import urllib.error
 import urllib.request
 from pathlib import Path
 
-UA = {"User-Agent": "mer-register-harvester/1.0 (+https://mer-register.nl; contact: richard.de.graaf@conteo-consulting.nl)"}
 HERE = Path(__file__).parent
+
+
+def _contact() -> str:
+    """Contactadres voor de User-Agent, of "" als er geen is ingesteld.
+
+    Komt uit de omgevingsvariabele MER_HARVEST_CONTACT, anders uit die sleutel
+    in de `.env` in de repo-root. Bewust geen adres in de code: zonder instelling
+    gaat de harvester zonder contactadres de deur uit.
+    """
+    waarde = os.environ.get("MER_HARVEST_CONTACT", "").strip()
+    if waarde:
+        return waarde
+    env = HERE.parent / ".env"
+    if env.exists():
+        for regel in env.read_text(encoding="utf-8", errors="replace").splitlines():
+            sleutel, _, rest = regel.partition("=")
+            if sleutel.strip() == "MER_HARVEST_CONTACT":
+                return rest.strip().strip('"').strip("'")
+    return ""
+
+
+def user_agent(naam: str = "mer-register-harvester/1.0") -> dict:
+    """User-Agent-header; het contactadres alleen als het is ingesteld."""
+    contact = _contact()
+    extra = f"; contact: {contact}" if contact else ""
+    return {"User-Agent": f"{naam} (+https://mer-register.nl{extra})"}
+
+
+UA = user_agent()
 DB_PATH = HERE / "data" / "mer.db"
 
 MAX_STRIKES = 5
