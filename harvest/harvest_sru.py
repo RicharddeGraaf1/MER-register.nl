@@ -16,7 +16,9 @@ import urllib.request
 from pathlib import Path
 
 SRU = "https://repository.overheid.nl/sru"
-UA = {"User-Agent": "mer-register-poc/0.1 (contact: richard.de.graaf@conteo-consulting.nl)"}
+from lib import user_agent  # noqa: E402
+
+UA = user_agent("mer-register-poc/0.1")
 
 # Titel-query: vangt kennisgevingen die over een MER gaan (niet elke terloopse vermelding)
 BASE_QUERY = 'dt.title any "milieueffectrapport milieueffectrapportage"'

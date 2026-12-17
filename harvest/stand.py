@@ -75,6 +75,7 @@ def _nieuwste_bij_bron(timeout: int = 20) -> tuple[str | None, str]:
     import re
     import urllib.parse
     import urllib.request
+    from lib import user_agent
     SRU = "https://repository.overheid.nl/sru"
     QUERY = ('dt.title any "milieueffectrapport milieueffectrapportage"'
              ' sortBy dt.date/sort.descending')
@@ -84,8 +85,7 @@ def _nieuwste_bij_bron(timeout: int = 20) -> tuple[str | None, str]:
     })
     req = urllib.request.Request(
         f"{SRU}?{params}",
-        headers={"User-Agent": "mer-register-stand/1.0 "
-                               "(contact: richard.de.graaf@conteo-consulting.nl)"})
+        headers=user_agent("mer-register-stand/1.0"))
     try:
         xml = urllib.request.urlopen(req, timeout=timeout).read().decode("utf-8", "replace")
     except Exception as e:

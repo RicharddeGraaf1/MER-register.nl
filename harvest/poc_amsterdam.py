@@ -13,7 +13,9 @@ import re
 import urllib.request
 from pathlib import Path
 
-UA = {"User-Agent": "mer-register-poc/0.1 (richard.de.graaf@conteo-consulting.nl)"}
+from lib import user_agent  # noqa: E402
+
+UA = user_agent("mer-register-poc/0.1")
 HERE = Path(__file__).parent
 DATA = HERE / "data"
 WEB = HERE.parent / "web"
