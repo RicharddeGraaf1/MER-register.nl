@@ -11,7 +11,27 @@ python load_events.py         # kanaal A: KOOP SRU  -> tabel event   (~2.260 eve
 python load_commissie.py      # kanaal B: Commissie -> project+document (~3.617 projecten, ~1u, resumable)
 python build_links.py         # koppel A<->B         -> project_event_link
 python export_mer_data.py     # bouw trajecten       -> ../web/mer-data.js
+python soort_mer.py           # plan- of project-MER uit de LOKALE OCD -> data/soort-ocd/soort_per_project.csv
+python add_soort_to_merdata.py  # zet soort + bewijs in ../web/mer-data.js
 ```
+
+### Soort MER (plan, project, plan+project, onbekend)
+
+`soort_mer.py` leest alleen de lokale OCD-database (read-only, geen netwerk) en
+zoekt per traject naar bewijs: `planmer` in de naam van de Commissie-PDF, een
+expliciete term of wetsartikel in de tekst van het gekoppelde Wro-plan of de
+Ow-regeling, of "plan-MER"/"project-MER" letterlijk in de titel van het traject
+of van een bekendmaking. `add_soort_to_merdata.py` neemt daarvan alleen de
+gevallen met zekerheid ≥ 0,6 over; de rest wordt `onbekend`.
+
+Er wordt **niet** geraden uit titelwoorden als "windpark" of "veehouderij". Bij
+de toets van 2026-12-16 hoorde zo'n titel in 50 van de 64 gevallen met bewijs
+toch bij een plan-MER (via het bestemmings- of inpassingsplan). Stand toen:
+582 van 3.501 trajecten ingedeeld (549 plan, 13 project, 20 plan+project).
+
+Lokaal ontbreken `mer.project_regeling` (alleen op prod) en de inhoud van
+`wro.wro_bronbestand`; het script bouwt de koppeling daarom zelf in geheugen na.
+Op een database mét die tabellen zal de dekking hoger uitvallen.
 
 - **`lib.py`** — gedeelde HTTP (beleefd, 429-adaptief: bij aanhoudende 429/503
   remt af en stopt netjes) + SQLite-helpers.
